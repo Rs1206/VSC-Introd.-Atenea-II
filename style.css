@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.head{
+    /* margin: none;
+    background-image: url(wallpaperbetter.com_1920x1080\ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    height: 200vh;*/
+    min-height: 200vh;
+    background:
+    radial-gradient(circle at top left, #0066ff 0%, transparent 30%),
+    radial-gradient(circle at bottom right, #00ffff 0%, transparent 30%),
+    #000000; /*Esta parte la busque por chatGPT porque no sabia que fondo ponerle, y ya es lo unico que busque*/ 
+}
+.title{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 40px;
+    background-color: transparent;
+    color: #00aaff;
+    display: flex;
+    border-radius: 25px;
+    border: 2px solid white;
+    width: 90%;
+    max-width: 750px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 0% auto;
+    transition: all 0.5s ease;
+}
+.title:hover{
+    transform: translateX(5px);
+    box-shadow: 0 0 15px white;
+    background-color: #00aaff;
+    color: white;
+    
+}
+.descripcion{
+    margin: 0 auto;
+    border: 2px white solid;
+    border-radius: 25px;
+    height: 275px;
+    width: 300px;
+    display: flex;
+    padding: 10px 5px;
+    background-repeat: no-repeat;
+    font-family: "Playwrite GB J", cursive;
+    font-optical-sizing: auto;
+    font-weight: 10px;
+    color: white;
+    transition: all 0.5s ease;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    cursor: pointer;
+}
+.descripcion:hover{
+    transform: translateX(5px);
+    box-shadow: 0 0 15px white;
+    background-position: center;
+    color: transparent;
+    background-size: 300px;
+    background-color: transparent;
+    background-blend-mode: multiply;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(https://minisystem.com.br/wp-content/uploads/2012/08/GPX8-Purple.png);
+
+}
+.SONY{
+    position: fixed;
+    bottom: 20px;
+    z-index: 9999;
+    right: 20px;
+    background-color: black;
+    padding: 11px;
+    border-radius: 20px;
+    width: 100px;
+    border-width: 1px;
+    transition: all 0.5s ease;
+    height: 45px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-color: white;
+    background-image: url(ChatGPT\ Image\ 6\ jun\ 2026\,\ 10_51_21.png);
+    background-position: center;
+    background-size: 100%;
+}
+.SONY:hover{
+    background-position: center;
+    transform: translateY(10%);
+    background-size: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    background-image: url(ChatGPT\ Image\ 6\ jun\ 2026\,\ 11_21_52.png);
+    box-shadow: 0 0 15px white;
+}
+.caracteristicas {
+    top: 275px;
+    right: 60px;
+    width: 350px;
+    height: 700px;
+    position: absolute;
+    font-family: "Playwrite GB J", cursive;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.tit-carac{
+    font-family: "Playwrite GB J", cursive;
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.potencia,
+.bazuca,
+.bandeja,
+.usb {
+    font-family: "Playwrite GB J", cursive;
+
+    width: 85%;
+    max-width: 650px;
+
+    padding: 20px;
+    border-radius: 15px;
+
+    background: transparent;
+    border: 1px solid white;
+    color: red;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+.potencia:hover,
+.bazuca:hover,
+.bandeja:hover,
+.usb:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 15px white;
+    background-color: red;
+    color: white;
+}
+
+.descr {
+    margin: 0;
+    font-size: 14px;
+    color: white;
+}
+.tit{
+    margin: 0;
+    font-size: 20px;
+}
+.carac{
+    color: white;
+    font-family: "Playwrite GB J", cursive;
+    font-size: 32px;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 25px;
+    margin-top: 30px;
+}
+.recomen{
+    margin: 0 auto;
+    border: 2px white solid;
+    border-radius: 25px;
+    height: 465px;
+    width: 425px;
+    display: flex;
+    padding: 20px 20px;
+    font-family: "Playwrite GB J", cursive;
+    color: yellow;
+    transition: all 1s ease;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    position: relative;
+    left: -500px;
+    top: -285px;
+    transition: all 0.3s ease;
+}
+/* .resumen{
+    font-family: "Playwrite GB J", cursive;
+    max-width: 650px;
+    background: transparent;
+    color: white;
+    display: flex;
+    transition: all 0.3s ease; */
+
+.rec{
+    font-family: "Playwrite GB J", cursive;
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    left: -500px;
+    top: -290px;
+}
+.recomen:hover{
+    transform: translateX(5px);
+    box-shadow: 0 0 15px white;
+    background-color: yellow;
+    color: black;
+}
